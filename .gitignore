@@ -1,0 +1,35 @@
+### 프로젝트 빌드 및 도구 ###
+.gradle/
+build/
+bin/
+out/
+target/
+HELP.md
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+### Eclipse / STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+### VS Code ###
+.vscode/
+
+### 데이터베이스 및 임시 파일 ###
+*.db
+*.trace.db
+.DS_Store
+Thumbs.db
+
+### 예외 사항 (제외하지 않을 파일들) ###
+!gradle/wrapper/gradle-wrapper.jar
